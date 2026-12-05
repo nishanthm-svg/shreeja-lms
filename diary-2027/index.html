@@ -56,7 +56,7 @@ button:focus-visible,a.dl:focus-visible{outline:3px solid #fff;outline-offset:2p
 <div class="count" id="count" aria-live="polite">Cover</div>
 <button id="next" type="button" aria-label="Next page">Next ›</button>
 <button class="ghost" id="last" type="button" aria-label="Go to back cover">Back</button>
-<a class="dl" href="Shreeja-Diary-2027.pdf?v=5" download>Download PDF</a>
+<a class="dl" href="Shreeja-Diary-2027.pdf?v=6" download>Download PDF</a>
 </div>
 <div class="hint">Drag a page corner, click a page, or use the ← → keys to turn pages.</div>
 <script src="pageflip.js"></script>
@@ -66,7 +66,7 @@ const N=24;
 const el=document.getElementById('book');
 const ids=Array.from({length:N},(_,i)=>String(i+1).padStart(2,'0'));
 // build real <img> pages so the browser draws them at full screen sharpness (4K source, 2K for small screens)
-el.innerHTML=ids.map((n,i)=>'<div class="page"'+((i===0||i===N-1)?' data-density="hard"':'')+'><img src="pages/p'+n+'-2k.jpg" srcset="pages/p'+n+'-2k.jpg?v=5 1422w, pages/p'+n+'-4k.jpg?v=5 2844w" sizes="(max-width:760px) 100vw, 50vw" alt="Diary page '+(i+1)+'" decoding="async"'+(i>3?' loading="eager"':'')+'></div>').join('');
+el.innerHTML=ids.map((n,i)=>'<div class="page"'+((i===0||i===N-1)?' data-density="hard"':'')+'><img src="pages/p'+n+'-2k.jpg" srcset="pages/p'+n+'-2k.jpg?v=6 1422w, pages/p'+n+'-4k.jpg?v=6 2844w" sizes="(max-width:760px) 100vw, 50vw" alt="Diary page '+(i+1)+'" decoding="async"'+(i>3?' loading="eager"':'')+'></div>').join('');
 const count=document.getElementById('count');
 const prev=document.getElementById('prev'),next=document.getElementById('next');
 let flip=null;
